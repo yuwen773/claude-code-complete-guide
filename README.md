@@ -54,7 +54,24 @@ docsify serve docs
 
 ## 导出 PDF
 
+### 方式一：浏览器打印
 在浏览器中打开任意页面，按 `Ctrl+P` / `Cmd+P`，选择"另存为 PDF"。
+
+### 方式二：批量导出（推荐）
+使用脚本将整个文档导出为单个 PDF 文件：
+
+```bash
+# 安装依赖
+npm install puppeteer pdf-lib
+
+# 启动 docsify 服务
+docsify serve docs
+
+# 运行导出脚本
+node scripts/export-pdf.js
+```
+
+输出文件：`claude-code-complete-guide.pdf`
 
 ## 源码来源
 
